@@ -36,6 +36,3 @@ Picerijo vodi Lucija Izak s.p. v Dravogradu. Gostje jo na Googlu ocenjujejo z oc
 | Petek | 9.00–22.00 |
 | Sobota | 12.00–22.00 |
 
-## O projektu
-
-To spletno stran izdelujemo v okviru vaj pri predmetu KIDS na FERI, Univerza v Mariboru. Projekt vodimo prek GitHub Projects, naloge pa razporejamo z mejniki in oznakami.
