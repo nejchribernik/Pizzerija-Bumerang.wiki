@@ -18,4 +18,14 @@ Picerija je med domačini poznana že vrsto let. Od leta 2018 deluje kot Pizzeri
 
 ## Kontakt
 
-- **Naslov:** Robindvor
+- **Naslov:** Robindvor 103, 2370 Dravograd
+- **Telefon:** 051 642 902
+- **Facebook:** [Bumerangpizza46](https://www.facebook.com/Bumerangpizza46/)
+
+## Delovni čas (jesensko-zimski)
+
+| Dan | Čas |
+|---|---|
+| Ponedeljek–četrtek | 9.00–21.00 |
+| Petek | 9.00–22.00 |
+| Sobota | 12.00–22.00 |
