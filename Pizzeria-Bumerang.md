@@ -1,38 +1,41 @@
-# Pizzerija Bumerang
+# Pizzeria Bumerang
 
-**Pizzerija Bumerang** je družinska picerija, ki gostom pripravlja sveže pice iz kakovostnih lokalnih sestavin. Ime Bumerang izraža našo idejo: gost se k nam rad vrne.
+**Pizzeria Bumerang** je picerija v Dravogradu, ki jo vodi Lucija Izak s.p. Gostom ponuja pice, prigrizke, solate in testenine, z možnostjo dostave. Ima zunanji vrt in otroški jedilnik, zato je primerna za družine in skupine prijateljev.
 
 ## Vizija
 
-Želimo postati priljubljeno srečanje prijateljev in družin, kjer se vsak obisk konča z nasmehom. Verjamemo v preproste, a kakovostne sestavine, prijazno postrežbo in toplo vzdušje.
+Želimo, da se gostje pri nas počutijo domače in se radi vračajo, kot bumerang. Ponujamo kakovostno hrano po zmerni ceni in prijazno postrežbo. `[DOPOLNI: lastna vizija podjetja]`
 
 ## Kaj ponujamo
 
-- **Pice** na tankem, ročno razvaljanem testu, pečene v kamniti peči
-- **Klasične pice**: Margherita, Capricciosa, Quattro formaggi
-- **Hišne pice** z lokalnimi sestavinami in sezonsko ponudbo
-- **Testenine in solate** za lažji obrok
-- **Sladice** (tiramisu, palačinke)
-- **Dostava in prevzem** na domu ali v lokalu
+- **Pice:** Margarita, Vegi, Morska, Tuna, Mozzarella
+- **Prigrizki:** mozzarella palčke, čebulni obročki, ocvrt sir
+- **Vegi burger**
+- **Solate in testenine**
+- **Dostava** jedi
+- **Otroški jedilnik** in **zunanji vrt**
+- Cenovni razred: približno 10–15 € na osebo
 
 ## Zgodovina
 
-Pizzerija Bumerang je bila ustanovljena leta 2015 kot majhen lokal s šestimi mizami. Z leti smo zaradi zadovoljnih gostov lokal povečali, uredili vrt in uvedli dostavo. Danes smo ena najbolj priljubljenih picerij v kraju.
+`[DOPOLNI: leto ustanovitve in razvoj lokala]`
 
-## Naše vrednote
-
-- **Kakovost**: sveže in lokalne sestavine
-- **Gostoljubnost**: vsak gost je dobrodošel
-- **Zanesljivost**: hitra in natančna postrežba
-- **Skupnost**: sodelovanje z lokalnimi dobavitelji
+Picerijo vodi Lucija Izak s.p. v Dravogradu. Gostje jo na Googlu ocenjujejo z oceno 4,6 na podlagi več kot 290 ocen.
 
 ## Kontakt
 
-- Naslov: Glavna ulica 1, Ravne na Koroškem
-- Telefon: 02 123 45 67
-- E-pošta: info@pizzerija-bumerang.si
-- Delovni čas: pon–čet 10.00–22.00, pet–sob 10.00–24.00, ned 12.00–21.00
+- **Naslov:** Robindvor 103, 2370 Dravograd
+- **Telefon:** 051 642 902
+- **Facebook:** [Bumerangpizza46](https://www.facebook.com/Bumerangpizza46/)
+
+## Delovni čas (jesensko-zimski)
+
+| Dan | Čas |
+|---|---|
+| Ponedeljek–četrtek | 9.00–21.00 |
+| Petek | 9.00–22.00 |
+| Sobota | 12.00–22.00 |
 
 ## O projektu
 
-To spletno stran izdelujemo v okviru vaj pri predmetu KIDS. Projekt vodimo prek GitHub Projects, naloge pa razporejamo z mejniki in oznakami.
+To spletno stran izdelujemo v okviru vaj pri predmetu KIDS na FERI, Univerza v Mariboru. Projekt vodimo prek GitHub Projects, naloge pa razporejamo z mejniki in oznakami.
