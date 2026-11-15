@@ -4,7 +4,7 @@
 
 ## Vizija
 
-Želimo, da se gostje pri nas počutijo domače in se radi vračajo, kot bumerang. Ponujamo kakovostno hrano po zmerni ceni in prijazno postrežbo. `[DOPOLNI: lastna vizija podjetja]`
+Želimo, da se gostje pri nas počutijo domače in se radi vračajo, kot bumerang. Ponujamo kakovostno hrano po zmerni ceni in prijazno postrežbo. 
 
 ## Kaj ponujamo
 
@@ -18,7 +18,7 @@
 
 ## Zgodovina
 
-`[DOPOLNI: leto ustanovitve in razvoj lokala]`
+Picerija je med domačini poznana že vrsto let. Od leta 2018 deluje kot Pizzeria Bumerang Lucija Izak s.p. Gostje jo na Googlu ocenjujejo z oceno 4,6 na podlagi več kot 290 ocen.
 
 Picerijo vodi Lucija Izak s.p. v Dravogradu. Gostje jo na Googlu ocenjujejo z oceno 4,6 na podlagi več kot 290 ocen.
 
