@@ -4,7 +4,7 @@
 
 ## Vizija
 
-Želijo, da se gostje pri nas počutijo domače in se radi vračajo, kot bumerang. Ponujamo kakovostno hrano po zmerni ceni in prijazno postrežbo. 
+Želijo, da se gostje pri njih počutijo domače in se radi vračajo, kot bumerang. Ponujajo kakovostno hrano po zmerni ceni in prijazno postrežbo. 
 
 ## Kaj ponujamo
 
